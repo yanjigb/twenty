@@ -130,7 +130,7 @@
     "moize": "^6.1.6",
     "nest-commander": "^3.12.0",
     "next": "14.0.4",
-    "next-mdx-remote": "^4.4.1",
+    "next-mdx-remote": "^6.0.0",
     "nodemailer": "^6.9.8",
     "openapi-types": "^12.1.3",
     "overlayscrollbars": "^2.6.1",
