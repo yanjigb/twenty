@@ -85,7 +85,7 @@
     "drizzle-orm": "^0.29.3",
     "esbuild-plugin-svgr": "^2.1.0",
     "facepaint": "^1.2.1",
-    "file-type": "16.5.4",
+    "file-type": "21.3.1",
     "framer-motion": "^10.12.17",
     "googleapis": "105",
     "graphiql": "^3.1.1",
